@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GLOWCIA | Beauty Salon & Spa</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<header>
+    <nav class="navbar">
+        <div class="logo">
+            GLOWCIA
+            <span>BEAUTY SALON & SPA</span>
+        </div>
+
+        <div class="nav-menu">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#services">Services</a>
+            <a href="#gallery">Gallery</a>
+            <a href="#contact">Contact</a>
+        </div>
+
+        <button class="nav-button" onclick="openLogin()">
+            Book Now
+        </button>
+    </nav>
+</header>
+
+
+<!-- HERO -->
+<section class="hero" id="home">
+
+    <div class="hero-content">
+        <p class="small-title">SELAMAT DATANG DI GLOWCIA</p>
+
+        <h1>
+            Where Elegance<br>
+            Meets Beauty
+        </h1>
+
+        <p class="hero-description">
+            Discover your natural beauty and enjoy
+            the best self-care experience with our
+            professional beauty treatments.
+        </p>
+
+        <button onclick="openLogin()" class="primary-button">
+            BOOK YOUR APPOINTMENT
+        </button>
+    </div>
+
+    <div class="hero-image">
+        <img src="WhatsApp Image 2026-12-24 at 14.24.38.jpeg"
+             alt="Beauty Woman">
+    </div>
+
+</section>
+
+
+<!-- ABOUT -->
+<section class="about section" id="about">
+
+    <div class="about-image">
+        <img src="c:\Users\MyBook14H\Downloads\HAIR.jpeg"
+             alt="Beauty Salon">
+    </div>
+
+    <div class="about-content">
+        <p class="small-title">ABOUT GLOWCIA</p>
+
+        <h2>Beauty Begins With Self Love</h2>
+
+        <p>
+            GLOWCIA adalah tempat perawatan kecantikan
+            yang menghadirkan pengalaman self-care
+            dengan layanan profesional dan suasana
+            yang nyaman.
+        </p>
+
+        <p>
+            Kami percaya setiap orang memiliki
+            kecantikan alami yang pantas untuk
+            dirawat dan ditonjolkan.
+        </p>
+
+        <button class="primary-button" onclick="openLogin()">
+            Explore Our Services
+        </button>
+    </div>
+
+</section>
+
+
+<!-- SERVICES -->
+<section class="services section" id="services">
+
+    <div class="section-heading">
+        <p class="small-title">WHAT WE OFFER</p>
+        <h2>Our Services</h2>
+        <p>Discover the beauty treatments made for you.</p>
+    </div>
+
+    <div class="service-container">
+
+        <div class="service-card">
+            <img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?w=600">
+            <div class="service-info">
+                <h3>Hair Styling</h3>
+                <p>Haircut, styling, and hair treatment.</p>
+                <span>Mulai Rp75.000</span>
+                <button onclick="bookService('Hair Styling')">
+                    Book Service
+                </button>
+            </div>
+        </div>
+
+        <div class="service-card">
+            <img src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?w=600">
+            <div class="service-info">
+                <h3>Spa & Wellness</h3>
+                <p>Relaxing massage and body spa.</p>
+                <span>Mulai Rp150.000</span>
+                <button onclick="bookService('Spa & Wellness')">
+                    Book Service
+                </button>
+            </div>
+        </div>
+
+        <div class="service-card">
+            <img src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?w=600">
+            <div class="service-info">
+                <h3>Facial Treatment</h3>
+                <p>Refresh your skin with facial care.</p>
+                <span>Mulai Rp120.000</span>
+                <button onclick="bookService('Facial Treatment')">
+                    Book Service
+                </button>
+            </div>
+        </div>
+
+        <div class="service-card">
+            <img src="https://images.unsplash.com/photo-1604654894610-df63bc536371?w=600">
+            <div class="service-info">
+                <h3>Nail Treatment</h3>
+                <p>Manicure and pedicure treatment.</p>
+                <span>Mulai Rp85.000</span>
+                <button onclick="bookService('Nail Treatment')">
+                    Book Service
+                </button>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- BOOKING -->
+<section class="booking-section section" id="booking">
+
+    <div class="section-heading">
+        <p class="small-title">MAKE YOURSELF A PRIORITY</p>
+        <h2>Book an Appointment</h2>
+        <p>Schedule your beauty session with us.</p>
+    </div>
+
+    <div class="booking-container">
+
+        <div class="booking-image">
+            <img src="https://images.unsplash.com/photo-1516975080664-ed2fc6a32937?w=800">
+            <div>
+                <h3>Your Beauty, Our Passion.</h3>
+                <p>Take a moment for yourself.</p>
+            </div>
+        </div>
+
+        <form id="bookingForm" class="booking-form">
+
+            <label>Full Name</label>
+            <input type="text" id="customerName"
+                   placeholder="Enter your name" required>
+
+            <label>Email Address</label>
+            <input type="email" id="customerEmail"
+                   placeholder="Enter your email" required>
+
+            <label>Phone Number</label>
+            <input type="tel" id="phone"
+                   placeholder="Enter your phone number" required>
+
+            <label>Choose Service</label>
+            <select id="service" required>
+                <option value="">Select treatment</option>
+                <option>Hair Styling</option>
+                <option>Spa & Wellness</option>
+                <option>Facial Treatment</option>
+                <option>Nail Treatment</option>
+            </select>
+
+            <label>Appointment Date</label>
+            <input type="date" id="date" required>
+
+            <label>Appointment Time</label>
+            <select id="time" required>
+                <option value="">Select time</option>
+                <option>09:00</option>
+                <option>10:00</option>
+                <option>11:00</option>
+                <option>13:00</option>
+                <option>14:00</option>
+                <option>15:00</option>
+                <option>16:00</option>
+            </select>
+
+            <button type="submit" class="primary-button">
+                CONFIRM APPOINTMENT
+            </button>
+
+        </form>
+
+    </div>
+
+</section>
+
+
+<!-- GALLERY -->
+<section class="gallery section" id="gallery">
+
+    <div class="section-heading">
+        <p class="small-title">OUR BEAUTY SPACE</p>
+        <h2>Our Gallery</h2>
+        <p>A glimpse of our beauty and relaxation experience.</p>
+    </div>
+
+    <div class="gallery-container">
+        <img src="c:\Users\MyBook14H\Downloads\HAIR.jpeg">
+        <img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?w=600">
+        <img src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?w=600">
+        <img src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?w=600">
+    </div>
+
+</section>
+
+
+<!-- BOOKING HISTORY -->
+<section class="history-section section" id="history">
+
+    <div class="section-heading">
+        <p class="small-title">YOUR BEAUTY JOURNEY</p>
+        <h2>My Appointments</h2>
+    </div>
+
+    <div id="bookingHistory" class="history-container">
+        <p>Please login to see your appointments.</p>
+    </div>
+
+</section>
+
+
+<!-- CONTACT -->
+<footer id="contact">
+
+    <div class="footer-logo">GLOWCIA</div>
+
+    <p>Beauty is not just how you look, it's how you feel.</p>
+
+    <p>Beauty Salon & Spa | Contact: 0882 1851 1787</p>
+
+    <p class="copyright">
+        © 2026 GLOWCIA. All Rights Reserved.
+    </p>
+
+</footer>
+
+
+<!-- LOGIN POPUP -->
+<div id="loginPopup" class="popup hidden">
+
+    <div class="popup-box">
+
+        <button class="close-button" onclick="closeLogin()">×</button>
+
+        <h2>Welcome Back</h2>
+        <p>Login to your GLOWCIA account.</p>
+
+        <form id="loginForm">
+
+            <label>Email</label>
+            <input type="email" id="loginEmail" required>
+
+            <label>Password</label>
+            <input type="password" id="loginPassword" required>
+
+            <button type="submit" class="primary-button">
+                LOGIN
+            </button>
+
+        </form>
+
+        <p class="switch-text">
+            Don't have an account?
+            <a href="#" onclick="showRegister()">Register</a>
+        </p>
+
+    </div>
+
+</div>
+
+
+<!-- REGISTER POPUP -->
+<div id="registerPopup" class="popup hidden">
+
+    <div class="popup-box">
+
+        <button class="close-button" onclick="closeRegister()">×</button>
+
+        <h2>Create Account</h2>
+        <p>Join GLOWCIA and enjoy your beauty journey.</p>
+
+        <form id="registerForm">
+
+            <label>Full Name</label>
+            <input type="text" id="registerName" required>
+
+            <label>Email</label>
+            <input type="email" id="registerEmail" required>
+
+            <label>Password</label>
+            <input type="password" id="registerPassword" required>
+
+            <button type="submit" class="primary-button">
+                REGISTER
+            </button>
+
+        </form>
+
+        <p class="switch-text">
+            Already have an account?
+            <a href="#" onclick="showLogin()">Login</a>
+        </p>
+
+    </div>
+
+</div>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
