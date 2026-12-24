@@ -23,7 +23,7 @@ body {
     --brown: #705451;
 }
 
-/* NAVBAR */
+
 
 header {
     background: #fffaf8;
@@ -82,7 +82,7 @@ header {
     letter-spacing: 1px;
 }
 
-/* BUTTON */
+
 
 .primary-button {
     background: var(--pink);
@@ -101,7 +101,7 @@ header {
     transform: translateY(-2px);
 }
 
-/* HERO */
+
 
 .hero {
     min-height: 550px;
@@ -152,7 +152,6 @@ header {
     border-radius: 180px 180px 0 0;
 }
 
-/* GENERAL SECTION */
 
 .section {
     padding: 90px 9%;
@@ -175,7 +174,7 @@ header {
     font-size: 13px;
 }
 
-/* ABOUT */
+
 
 .about {
     display: flex;
@@ -213,7 +212,6 @@ header {
     margin-bottom: 15px;
 }
 
-/* SERVICES */
 
 .services {
     background: var(--cream);
@@ -281,7 +279,6 @@ header {
     color: white;
 }
 
-/* BOOKING */
 
 .booking-section {
     background: white;
@@ -352,7 +349,7 @@ header {
     margin-top: 25px;
 }
 
-/* GALLERY */
+
 
 .gallery {
     background: var(--cream);
@@ -375,7 +372,6 @@ header {
     transform: scale(1.03);
 }
 
-/* HISTORY */
 
 .history-section {
     background: white;
@@ -412,7 +408,7 @@ header {
     cursor: pointer;
 }
 
-/* FOOTER */
+
 
 footer {
     background: #705451;
@@ -503,7 +499,6 @@ footer p {
     text-decoration: none;
 }
 
-/* RESPONSIVE */
 
 @media(max-width: 850px) {
 
@@ -576,6 +571,11 @@ footer p {
 
     .logo {
         font-size: 21px;
-    }
 
+    }
+    .history-container > p {
+    text-align: center;
+    width: 100%;
+    padding: 30px 0;
+}
 }
